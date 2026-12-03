@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse">
+<path d="M0,1.8 L10,5 L0,8.2 z" fill="#111"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="1.6" markerHeight="1.6"><circle cx="5" cy="5" r="4" fill="#111"/></marker>
+<pattern id="hs" patternUnits="userSpaceOnUse" width="1.6" height="1.6" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="1.6" stroke="#111" stroke-width="0.13"/></pattern>
+<pattern id="hb" patternUnits="userSpaceOnUse" width="2.4" height="2.4" patternTransform="rotate(-45)">
+<line x1="0" y1="0" x2="0" y2="2.4" stroke="#111" stroke-width="0.13"/><line x1="0.8" y1="0" x2="0.8" y2="2.4" stroke="#111" stroke-width="0.13"/></pattern>
+</defs>
+<style>
+ .vis{fill:none;stroke:#111;stroke-width:0.25;stroke-linejoin:round;stroke-linecap:round}
+ .hid{fill:none;stroke:#111;stroke-width:0.15;stroke-dasharray:1.6 0.8}
+ .thin{stroke:#111;stroke-width:0.13;fill:none} .dim{stroke:#111;stroke-width:0.13;fill:none}
+ .cl{stroke:#111;stroke-width:0.13;stroke-dasharray:6 1.2 1 1.2;fill:none}
+ .ph{stroke:#111;stroke-width:0.13;stroke-dasharray:6 1 1 1 1 1;fill:none}
+ .sec{fill:url(#hs);stroke:#111;stroke-width:0.25} .secb{fill:url(#hb);stroke:#111;stroke-width:0.25}
+ .blk{fill:#111;stroke:#111;stroke-width:0.1}
+ .frame{fill:none;stroke:#111;stroke-width:0.5} .tb{fill:none;stroke:#111;stroke-width:0.3}
+ text{font-family:"DejaVu Sans","Noto Sans CJK JP","Noto Sans JP",Arial,sans-serif;fill:#111}
+ .dt{font-size:2.6px} .vt{font-size:3.2px;font-weight:bold} .bt{font-size:2.6px;font-weight:bold}
+ .bal{fill:#fff;stroke:#111;stroke-width:0.18} .dot{fill:#111}
+ .tt{font-size:2.3px} .th{font-size:2.3px;font-weight:bold} .big{font-size:4.2px;font-weight:bold} .note{font-size:2.3px}
+ .sm{font-size:2.0px} .ref{font-size:2.2px;fill:#555}
+</style>
+<rect x="0" y="0" width="420.0" height="297.0" fill="#fff"/>
+<rect class="frame" x="10" y="10" width="400.0" height="277.0"/>
+<text class="ref" x="13" y="14.5">REFERENCE DRAWING · generated from the kettle_cad.py model · redraw in SOLIDWORKS before use</text>
+<circle class="vis" cx="72.00" cy="82.00" r="52.00" fill="none"/>
+<circle class="cl" cx="72.00" cy="82.00" r="50.00" fill="none"/>
+<circle class="thin" cx="72.00" cy="82.00" r="47.50" fill="none"/>
+<circle class="vis" cx="72.00" cy="82.00" r="37.50" fill="none"/>
+<circle class="vis" cx="72.00" cy="82.00" r="22.50" fill="none"/>
+<path class="vis" d="M68.50,71.31 A11.25,11.25 0 1 0 75.50,71.31 L75.50,68.85 L68.50,68.85 Z"/>
+<line class="cl" x1="15.00" y1="82.00" x2="129.00" y2="82.00"/>
+<line class="cl" x1="72.00" y1="25.00" x2="72.00" y2="139.00"/>
+<line class="dim" x1="124.00" y1="22.00" x2="109.44" y2="44.56" marker-end="url(#a)"/>
+<line class="thin" x1="124.00" y1="22.00" x2="148.00" y2="22.00"/>
+<text class="dt" x="124.40" y="21.20" text-anchor="start">Ø208 tip (throat)</text>
+<line class="dim" x1="118.00" y1="132.00" x2="98.62" y2="108.62" marker-end="url(#a)"/>
+<line class="thin" x1="118.00" y1="132.00" x2="127.00" y2="132.00"/>
+<text class="dt" x="118.40" y="131.20" text-anchor="start">Ø150</text>
+<line class="dim" x1="36.00" y1="132.00" x2="56.02" y2="97.97" marker-end="url(#a)"/>
+<line class="thin" x1="36.00" y1="132.00" x2="24.00" y2="132.00"/>
+<text class="dt" x="35.60" y="131.20" text-anchor="end">Ø90 hub</text>
+<text class="vt" x="72.00" y="150.00" text-anchor="middle">WORM WHEEL  ウォームホイール (item 10)</text>
+<path class="secb" d="M158.75,68.85 L158.75,59.50 L166.00,59.50 L166.00,44.50 L158.75,44.50 L158.75,34.50 L181.25,34.50 L181.25,44.50 L174.00,44.50 L174.00,59.50 L181.25,59.50 L181.25,68.85 Z"/>
+<path class="vis" d="M158.75,34.50 L158.75,30.00 L181.25,30.00 L181.25,34.50"/>
+<line class="vis" x1="158.75" y1="34.50" x2="181.25" y2="34.50"/>
+<line class="cl" x1="155.75" y1="32.00" x2="184.25" y2="32.00"/>
+<path class="secb" d="M158.75,93.25 L158.75,104.50 L166.00,104.50 L166.00,119.50 L158.75,119.50 L158.75,129.50 L181.25,129.50 L181.25,119.50 L174.00,119.50 L174.00,104.50 L181.25,104.50 L181.25,93.25 Z"/>
+<path class="vis" d="M158.75,129.50 L158.75,134.00 L181.25,134.00 L181.25,129.50"/>
+<line class="vis" x1="158.75" y1="129.50" x2="181.25" y2="129.50"/>
+<line class="cl" x1="155.75" y1="132.00" x2="184.25" y2="132.00"/>
+<line class="cl" x1="152.75" y1="82.00" x2="187.25" y2="82.00"/>
+<line class="thin" x1="158.75" y1="28.80" x2="158.75" y2="21.00"/>
+<line class="thin" x1="181.25" y1="28.80" x2="181.25" y2="21.00"/>
+<line class="dim" x1="158.75" y1="23.00" x2="181.25" y2="23.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="170.00" y="21.90" text-anchor="middle">45</text>
+<line class="dim" x1="166.00" y1="53.50" x2="174.00" y2="53.50" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="170.00" y="52.40" text-anchor="middle">16</text>
+<line class="thin" x1="182.45" y1="134.00" x2="192.25" y2="134.00"/>
+<line class="thin" x1="182.45" y1="30.00" x2="192.25" y2="30.00"/>
+<line class="dim" x1="190.25" y1="134.00" x2="190.25" y2="30.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="189.15" y="82.00" text-anchor="middle" transform="rotate(-90 189.15 82.00)">Ø208</text>
+<line class="thin" x1="182.45" y1="129.50" x2="199.25" y2="129.50"/>
+<line class="thin" x1="182.45" y1="34.50" x2="199.25" y2="34.50"/>
+<line class="dim" x1="197.25" y1="129.50" x2="197.25" y2="34.50" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="196.15" y="82.00" text-anchor="middle" transform="rotate(-90 196.15 82.00)">Ø190</text>
+<line class="thin" x1="157.55" y1="93.25" x2="149.75" y2="93.25"/>
+<line class="thin" x1="157.55" y1="68.85" x2="149.75" y2="68.85"/>
+<line class="dim" x1="151.75" y1="93.25" x2="151.75" y2="68.85" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="150.65" y="81.05" text-anchor="middle" transform="rotate(-90 150.65 81.05)">48.8 ⁺⁰·²₀</text>
+<line class="dim" x1="203.25" y1="100.00" x2="180.25" y2="93.25" marker-end="url(#a)"/>
+<line class="thin" x1="203.25" y1="100.00" x2="214.25" y2="100.00"/>
+<text class="dt" x="203.65" y="99.20" text-anchor="start">Ø45 H7</text>
+<line class="dim" x1="203.25" y1="64.00" x2="170.00" y2="68.85" marker-end="url(#a)"/>
+<line class="thin" x1="203.25" y1="64.00" x2="214.25" y2="64.00"/>
+<text class="dt" x="203.65" y="63.20" text-anchor="start">14 Js9</text>
+<path class="blk" d="M160.72,92.63 L162.78,93.87 L160.82,94.79 Z"/>
+<line class="thin" x1="161.75" y1="93.25" x2="155.75" y2="103.25"/>
+<rect class="thin" x="153.55" y="103.25" width="4.4" height="4.4" fill="#fff"/>
+<text class="th" x="155.75" y="106.55" text-anchor="middle">C</text>
+<rect class="thin" x="205.25" y="26.00" width="5.00" height="4.6" fill="#fff"/>
+<text class="tt" x="207.75" y="29.30" text-anchor="middle">↗</text>
+<rect class="thin" x="210.25" y="26.00" width="7.80" height="4.6" fill="#fff"/>
+<text class="tt" x="214.15" y="29.30" text-anchor="middle">0.03</text>
+<rect class="thin" x="218.05" y="26.00" width="5.00" height="4.6" fill="#fff"/>
+<text class="tt" x="220.55" y="29.30" text-anchor="middle">C</text>
+<line class="dim" x1="205.25" y1="28.30" x2="181.25" y2="32.00" marker-end="url(#a)"/>
+<text class="vt" x="170.00" y="150.00" text-anchor="middle">SECTION, TEETH NOT CUT  断面</text>
+<path class="vis" d="M28.00,198.75 L138.00,198.75 L138.00,187.00 L188.00,187.00 L188.00,198.75 L248.00,198.75 L248.00,211.25 L188.00,211.25 L188.00,223.00 L138.00,223.00 L138.00,211.25 L28.00,211.25 Z"/>
+<line class="thin" x1="138.00" y1="218.50" x2="188.00" y2="218.50"/>
+<line class="cl" x1="136.00" y1="221.00" x2="190.00" y2="221.00"/>
+<line class="thin" x1="138.00" y1="191.50" x2="188.00" y2="191.50"/>
+<line class="cl" x1="136.00" y1="189.00" x2="190.00" y2="189.00"/>
+<line class="cl" x1="24.00" y1="205.00" x2="252.00" y2="205.00"/>
+<line class="thin" x1="53.00" y1="198.75" x2="53.00" y2="211.25"/>
+<line class="thin" x1="93.00" y1="198.75" x2="93.00" y2="211.25"/>
+<line class="thin" x1="103.00" y1="198.75" x2="103.00" y2="211.25"/>
+<line class="thin" x1="223.00" y1="198.75" x2="223.00" y2="211.25"/>
+<line class="thin" x1="233.00" y1="198.75" x2="233.00" y2="211.25"/>
+<path class="vis" d="M30.50,198.75 L30.50,200.75 L50.50,200.75 L50.50,198.75"/>
+<line class="thin" x1="28.00" y1="197.55" x2="28.00" y2="177.00"/>
+<line class="thin" x1="93.00" y1="197.55" x2="93.00" y2="177.00"/>
+<line class="dim" x1="28.00" y1="179.00" x2="93.00" y2="179.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="60.50" y="177.90" text-anchor="middle">130</text>
+<line class="thin" x1="93.00" y1="197.55" x2="93.00" y2="177.00"/>
+<line class="thin" x1="103.00" y1="197.55" x2="103.00" y2="177.00"/>
+<line class="dim" x1="93.00" y1="179.00" x2="103.00" y2="179.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="98.00" y="177.90" text-anchor="middle">20</text>
+<line class="thin" x1="138.00" y1="185.80" x2="138.00" y2="177.00"/>
+<line class="thin" x1="188.00" y1="197.55" x2="188.00" y2="177.00"/>
+<line class="dim" x1="138.00" y1="179.00" x2="188.00" y2="179.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="163.00" y="177.90" text-anchor="middle">100</text>
+<line class="thin" x1="223.00" y1="197.55" x2="223.00" y2="177.00"/>
+<line class="thin" x1="233.00" y1="197.55" x2="233.00" y2="177.00"/>
+<line class="dim" x1="223.00" y1="179.00" x2="233.00" y2="179.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="228.00" y="177.90" text-anchor="middle">20</text>
+<line class="thin" x1="28.00" y1="197.55" x2="28.00" y2="171.00"/>
+<line class="thin" x1="138.00" y1="197.55" x2="138.00" y2="171.00"/>
+<line class="dim" x1="28.00" y1="173.00" x2="138.00" y2="173.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="83.00" y="171.90" text-anchor="middle">220</text>
+<line class="thin" x1="28.00" y1="197.55" x2="28.00" y2="165.00"/>
+<line class="thin" x1="223.00" y1="197.55" x2="223.00" y2="165.00"/>
+<line class="dim" x1="28.00" y1="167.00" x2="223.00" y2="167.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="125.50" y="165.90" text-anchor="middle">390</text>
+<line class="thin" x1="28.00" y1="212.45" x2="28.00" y2="233.00"/>
+<line class="thin" x1="248.00" y1="212.45" x2="248.00" y2="233.00"/>
+<line class="dim" x1="28.00" y1="231.00" x2="248.00" y2="231.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="138.00" y="229.90" text-anchor="middle">440</text>
+<line class="dim" x1="183.00" y1="237.00" x2="173.00" y2="223.00" marker-end="url(#a)"/>
+<line class="thin" x1="183.00" y1="237.00" x2="207.00" y2="237.00"/>
+<text class="dt" x="183.40" y="236.20" text-anchor="start">Ø72 tip, Ø54 root</text>
+<line class="dim" x1="101.00" y1="221.25" x2="98.00" y2="211.25" marker-end="url(#a)"/>
+<line class="thin" x1="101.00" y1="221.25" x2="113.00" y2="221.25"/>
+<text class="dt" x="101.40" y="220.45" text-anchor="start">Ø25 k6</text>
+<line class="dim" x1="231.00" y1="227.25" x2="228.00" y2="211.25" marker-end="url(#a)"/>
+<line class="thin" x1="231.00" y1="227.25" x2="243.00" y2="227.25"/>
+<text class="dt" x="231.40" y="226.45" text-anchor="start">Ø25 k6</text>
+<line class="dim" x1="43.50" y1="221.25" x2="40.50" y2="211.25" marker-end="url(#a)"/>
+<line class="thin" x1="43.50" y1="221.25" x2="73.50" y2="221.25"/>
+<text class="dt" x="43.90" y="220.45" text-anchor="start">Ø25 h7, key 8 N9 × 40</text>
+<text class="vt" x="138.00" y="249.00" text-anchor="middle">WORM AND SHAFT  ウォーム軸 (item 19)  1:2</text>
+<text class="sm" x="30.50" y="159.00" text-anchor="start">hand wheel end</text>
+<text class="th" x="292.00" y="22.00" text-anchor="start">GEAR DATA  歯車要目表</text>
+<rect class="tb" x="292.00" y="24.00" width="118.00" height="56.00"/>
+<text class="th" x="293.00" y="27.00" text-anchor="start">Item</text>
+<text class="th" x="329.00" y="27.00" text-anchor="start">Worm (19)</text>
+<line class="thin" x1="328.00" y1="24.00" x2="328.00" y2="80.00"/>
+<text class="th" x="370.00" y="27.00" text-anchor="start">Wheel (10)</text>
+<line class="thin" x1="369.00" y1="24.00" x2="369.00" y2="80.00"/>
+<line class="thin" x1="292.00" y1="28.00" x2="410.00" y2="28.00"/>
+<text class="tt" x="293.00" y="31.00" text-anchor="start">Tooth form</text>
+<text class="tt" x="329.00" y="31.00" text-anchor="start">ZA (straight axial)</text>
+<text class="tt" x="370.00" y="31.00" text-anchor="start">to suit worm</text>
+<line class="thin" x1="292.00" y1="32.00" x2="410.00" y2="32.00"/>
+<text class="tt" x="293.00" y="35.00" text-anchor="start">Module (axial)</text>
+<text class="tt" x="329.00" y="35.00" text-anchor="start">4</text>
+<text class="tt" x="370.00" y="35.00" text-anchor="start">4</text>
+<line class="thin" x1="292.00" y1="36.00" x2="410.00" y2="36.00"/>
+<text class="tt" x="293.00" y="39.00" text-anchor="start">Threads / teeth</text>
+<text class="tt" x="329.00" y="39.00" text-anchor="start">1, right hand</text>
+<text class="tt" x="370.00" y="39.00" text-anchor="start">50</text>
+<line class="thin" x1="292.00" y1="40.00" x2="410.00" y2="40.00"/>
+<text class="tt" x="293.00" y="43.00" text-anchor="start">Pressure angle</text>
+<text class="tt" x="329.00" y="43.00" text-anchor="start">20°</text>
+<text class="tt" x="370.00" y="43.00" text-anchor="start">20°</text>
+<line class="thin" x1="292.00" y1="44.00" x2="410.00" y2="44.00"/>
+<text class="tt" x="293.00" y="47.00" text-anchor="start">Diameter factor q</text>
+<text class="tt" x="329.00" y="47.00" text-anchor="start">16</text>
+<text class="tt" x="370.00" y="47.00" text-anchor="start">–</text>
+<line class="thin" x1="292.00" y1="48.00" x2="410.00" y2="48.00"/>
+<text class="tt" x="293.00" y="51.00" text-anchor="start">Pitch diameter</text>
+<text class="tt" x="329.00" y="51.00" text-anchor="start">64</text>
+<text class="tt" x="370.00" y="51.00" text-anchor="start">200</text>
+<line class="thin" x1="292.00" y1="52.00" x2="410.00" y2="52.00"/>
+<text class="tt" x="293.00" y="55.00" text-anchor="start">Tip diameter</text>
+<text class="tt" x="329.00" y="55.00" text-anchor="start">72</text>
+<text class="tt" x="370.00" y="55.00" text-anchor="start">208 (throat)</text>
+<line class="thin" x1="292.00" y1="56.00" x2="410.00" y2="56.00"/>
+<text class="tt" x="293.00" y="59.00" text-anchor="start">Root diameter</text>
+<text class="tt" x="329.00" y="59.00" text-anchor="start">54</text>
+<text class="tt" x="370.00" y="59.00" text-anchor="start">190</text>
+<line class="thin" x1="292.00" y1="60.00" x2="410.00" y2="60.00"/>
+<text class="tt" x="293.00" y="63.00" text-anchor="start">Lead / lead angle</text>
+<text class="tt" x="329.00" y="63.00" text-anchor="start">12.566 / 3°35′</text>
+<text class="tt" x="370.00" y="63.00" text-anchor="start">–</text>
+<line class="thin" x1="292.00" y1="64.00" x2="410.00" y2="64.00"/>
+<text class="tt" x="293.00" y="67.00" text-anchor="start">Length / face width</text>
+<text class="tt" x="329.00" y="67.00" text-anchor="start">100</text>
+<text class="tt" x="370.00" y="67.00" text-anchor="start">45</text>
+<line class="thin" x1="292.00" y1="68.00" x2="410.00" y2="68.00"/>
+<text class="tt" x="293.00" y="71.00" text-anchor="start">Centre distance</text>
+<text class="tt" x="329.00" y="71.00" text-anchor="start">132</text>
+<text class="tt" x="370.00" y="71.00" text-anchor="start">132</text>
+<line class="thin" x1="292.00" y1="72.00" x2="410.00" y2="72.00"/>
+<text class="tt" x="293.00" y="75.00" text-anchor="start">Ratio</text>
+<text class="tt" x="329.00" y="75.00" text-anchor="start">50 : 1</text>
+<text class="tt" x="370.00" y="75.00" text-anchor="start"></text>
+<line class="thin" x1="292.00" y1="76.00" x2="410.00" y2="76.00"/>
+<text class="tt" x="293.00" y="79.00" text-anchor="start">Material</text>
+<text class="tt" x="329.00" y="79.00" text-anchor="start">S45C, hardened</text>
+<text class="tt" x="370.00" y="79.00" text-anchor="start">CAC502 bronze</text>
+<text class="th" x="292.00" y="88.00" text-anchor="start">NOTES  注記</text>
+<text class="note" x="292.00" y="91.60" text-anchor="start">1. Wheel teeth hob-cut to suit the worm; the model shows</text>
+<text class="note" x="295.60" y="95.20" text-anchor="start">straight teeth (simplified).</text>
+<text class="note" x="292.00" y="98.80" text-anchor="start">2. Self-locking at rest only: lead angle 3.6° &lt; friction angle</text>
+<text class="note" x="295.60" y="102.40" text-anchor="start">6.1° (μ 0.10), but not when running (μ 0.05, 3.1°):</text>
+<text class="note" x="295.60" y="106.00" text-anchor="start">keep the lock pin (item 22).</text>
+<text class="note" x="292.00" y="109.60" text-anchor="start">3. Set backlash 0.15–0.30 at assembly; check the contact</text>
+<text class="note" x="295.60" y="113.20" text-anchor="start">pattern with marking blue.</text>
+<text class="note" x="292.00" y="116.80" text-anchor="start">4. Bearings: two 30205 tapered roller, in the housing</text>
+<text class="note" x="295.60" y="120.40" text-anchor="start">(KT100-005). Hand wheel keyed on the shaft end.</text>
+<text class="note" x="292.00" y="124.00" text-anchor="start">5. Unspecified tolerances JIS B 0405-m.</text>
+<rect class="tb" x="292.00" y="133.60" width="118.00" height="20.00"/>
+<text class="th" x="293.00" y="136.60" text-anchor="start">Fit</text>
+<text class="th" x="323.00" y="136.60" text-anchor="start">Limits (mm)</text>
+<line class="thin" x1="322.00" y1="133.60" x2="322.00" y2="153.60"/>
+<text class="th" x="363.00" y="136.60" text-anchor="start">Where</text>
+<line class="thin" x1="362.00" y1="133.60" x2="362.00" y2="153.60"/>
+<line class="thin" x1="292.00" y1="137.60" x2="410.00" y2="137.60"/>
+<text class="tt" x="293.00" y="140.60" text-anchor="start">Ø45 H7</text>
+<text class="tt" x="323.00" y="140.60" text-anchor="start">+0.025 / 0</text>
+<text class="tt" x="363.00" y="140.60" text-anchor="start">wheel bore</text>
+<line class="thin" x1="292.00" y1="141.60" x2="410.00" y2="141.60"/>
+<text class="tt" x="293.00" y="144.60" text-anchor="start">14 Js9</text>
+<text class="tt" x="323.00" y="144.60" text-anchor="start">±0.0215</text>
+<text class="tt" x="363.00" y="144.60" text-anchor="start">wheel keyway</text>
+<line class="thin" x1="292.00" y1="145.60" x2="410.00" y2="145.60"/>
+<text class="tt" x="293.00" y="148.60" text-anchor="start">Ø25 k6</text>
+<text class="tt" x="323.00" y="148.60" text-anchor="start">+0.015 / +0.002</text>
+<text class="tt" x="363.00" y="148.60" text-anchor="start">bearing seats</text>
+<line class="thin" x1="292.00" y1="149.60" x2="410.00" y2="149.60"/>
+<text class="tt" x="293.00" y="152.60" text-anchor="start">Ø25 h7, 8 N9</text>
+<text class="tt" x="323.00" y="152.60" text-anchor="start">0/−0.021, 0/−0.036</text>
+<text class="tt" x="363.00" y="152.60" text-anchor="start">hand-wheel seat</text>
+<rect class="tb" x="292.0" y="239.0" width="118.0" height="48.0" fill="#fff"/>
+<line class="thin" x1="292.00" y1="251.00" x2="410.00" y2="251.00"/>
+<line class="thin" x1="292.00" y1="263.00" x2="410.00" y2="263.00"/>
+<line class="thin" x1="292.00" y1="275.00" x2="410.00" y2="275.00"/>
+<line class="thin" x1="351.00" y1="251.00" x2="351.00" y2="287.00"/>
+<text class="big" x="294.00" y="244.50" text-anchor="start">WORM AND WORM WHEEL  ウォームギヤ</text>
+<text class="tt" x="294.00" y="249.00" text-anchor="start">Items 19 (worm) and 10 (wheel) · m4, 50:1</text>
+<text class="tt" x="294.00" y="255.00" text-anchor="start">DWG No.</text>
+<text class="th" x="294.00" y="259.50" text-anchor="start">KT100-004  Rev A</text>
+<text class="tt" x="353.00" y="255.00" text-anchor="start">SCALE / SHEET</text>
+<text class="th" x="353.00" y="259.50" text-anchor="start">1:2   A3   4/7</text>
+<text class="tt" x="294.00" y="267.00" text-anchor="start">PROJECTION</text>
+<text class="th" x="294.00" y="271.50" text-anchor="start">Third angle (JIS B 0001)</text>
+<text class="tt" x="353.00" y="267.00" text-anchor="start">MATERIAL / MASS</text>
+<text class="th" x="353.00" y="271.50" text-anchor="start">S45C / CAC502  12.4 kg</text>
+<text class="tt" x="294.00" y="279.00" text-anchor="start">DRAWN / CHECKED</text>
+<text class="th" x="294.00" y="283.50" text-anchor="start">____________ / ____________</text>
+<text class="tt" x="353.00" y="279.00" text-anchor="start">DATE / SOURCE</text>
+<text class="th" x="353.00" y="283.50" text-anchor="start">2026-12-03  kettle_cad.py</text>
+<circle class="thin" cx="347.00" cy="269.00" r="2.60" fill="none"/>
+<circle class="thin" cx="347.00" cy="269.00" r="1.20" fill="none"/>
+<path class="thin" d="M336.0,266.4 L341.0,267.8 L341.0,270.2 L336.0,271.6 Z"/>
+</svg>

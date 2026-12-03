@@ -1,0 +1,256 @@
+{
+  "geometry": {
+    "R_in_mm": 380.0,
+    "H_cyl_mm": 60.0,
+    "R_out_mm": 430.0,
+    "capacity_total_L": 142.2,
+    "working_L": 100.0,
+    "fill_depth_mm": 344,
+    "axis_below_rim_mm": 40
+  },
+  "masses_kg": {
+    "inner bowl (3 mm)": 25.0,
+    "outer shell (1.5 mm)": 15.7,
+    "rim flange": 4.5,
+    "heaters + insulation": 12.0,
+    "trunnion bosses": 4.0
+  },
+  "m_bowl_kg": 61.3,
+  "z_bowl_cg_mm": -222,
+  "m_food_kg": 105.0,
+  "z_food_cg_mm": -221,
+  "moving_total_kg": 166.3,
+  "spill_start_deg": 14.5,
+  "T_max_empty_Nm": 109,
+  "T_max_liquid_Nm": 109,
+  "T_max_rigid_Nm": 296,
+  "T_design_Nm": 370,
+  "worm": {
+    "module_mm": 4.0,
+    "ratio": 50.0,
+    "d1_mm": 64.0,
+    "d2_mm": 200.0,
+    "centre_distance_mm": 132.0,
+    "lead_angle_deg": 3.58,
+    "friction_angle_slow_deg": 6.07,
+    "friction_angle_running_deg": 3.05,
+    "eff_slow": 0.368,
+    "self_lock_static": true,
+    "self_lock_running": false,
+    "turns_for_95deg": 13.2,
+    "F_hand_liquid_N": 40,
+    "F_hand_rigid_N": 107,
+    "Ft2_N": 3702,
+    "Fr2_N": 1350,
+    "sigma_wheel_MPa": 50.3
+  },
+  "shaft": {
+    "R_v_N": 1223,
+    "M_idle_Nm": 85.6,
+    "M_drive_Nm": 328.0,
+    "idle_d30_vm_MPa": 32.3,
+    "idle_d30_SF": 6.3,
+    "drive_d45_vm_MPa": 51.3,
+    "drive_d45_SF": 4.0,
+    "drive_d45_with_kt1.6_SF": 2.5,
+    "bearing_radial_N": 5164
+  },
+  "pillar": {
+    "sigma_MPa": 31.7,
+    "SF": 6.5,
+    "top_deflection_mm": 1.69
+  },
+  "axis_options": [
+    {
+      "axis_vs_centre_mm": -20,
+      "axis_below_rim_mm": 80,
+      "max_liquid_Nm": 85,
+      "min_liquid_Nm": 0,
+      "max_rigid_Nm": 231,
+      "food_only_liquid_min_Nm": -6.1
+    },
+    {
+      "axis_vs_centre_mm": 0,
+      "axis_below_rim_mm": 60,
+      "max_liquid_Nm": 97,
+      "min_liquid_Nm": 0,
+      "max_rigid_Nm": 264,
+      "food_only_liquid_min_Nm": -0.2
+    },
+    {
+      "axis_vs_centre_mm": 20,
+      "axis_below_rim_mm": 40,
+      "max_liquid_Nm": 109,
+      "min_liquid_Nm": 0,
+      "max_rigid_Nm": 296,
+      "food_only_liquid_min_Nm": 0.0
+    },
+    {
+      "axis_vs_centre_mm": 60,
+      "axis_below_rim_mm": 0,
+      "max_liquid_Nm": 133,
+      "min_liquid_Nm": 0,
+      "max_rigid_Nm": 361,
+      "food_only_liquid_min_Nm": 0.0
+    }
+  ],
+  "tip_over": {
+    "unit_mass_kg": 223,
+    "cg_shift_mm": 136,
+    "half_base_depth_mm": 400
+  },
+  "heating": {
+    "P_kW": 12.0,
+    "heat_up_min_20_to_95C": 51,
+    "line_current_A_3ph_200V": 34.6
+  },
+  "torque_curve": [
+    {
+      "angle_deg": 0,
+      "empty_Nm": 0.0,
+      "full_liquid_Nm": 0.0,
+      "full_rigid_Nm": 0.0,
+      "litres_left": 100.0
+    },
+    {
+      "angle_deg": 5,
+      "empty_Nm": 9.5,
+      "full_liquid_Nm": 11.3,
+      "full_rigid_Nm": 25.8,
+      "litres_left": 100.0
+    },
+    {
+      "angle_deg": 10,
+      "empty_Nm": 19.0,
+      "full_liquid_Nm": 22.6,
+      "full_rigid_Nm": 51.4,
+      "litres_left": 100.0
+    },
+    {
+      "angle_deg": 15,
+      "empty_Nm": 28.3,
+      "full_liquid_Nm": 33.3,
+      "full_rigid_Nm": 76.7,
+      "litres_left": 96.7
+    },
+    {
+      "angle_deg": 20,
+      "empty_Nm": 37.4,
+      "full_liquid_Nm": 43.1,
+      "full_rigid_Nm": 101.3,
+      "litres_left": 82.0
+    },
+    {
+      "angle_deg": 25,
+      "empty_Nm": 46.2,
+      "full_liquid_Nm": 52.0,
+      "full_rigid_Nm": 125.2,
+      "litres_left": 68.1
+    },
+    {
+      "angle_deg": 30,
+      "empty_Nm": 54.7,
+      "full_liquid_Nm": 60.3,
+      "full_rigid_Nm": 148.1,
+      "litres_left": 55.1
+    },
+    {
+      "angle_deg": 35,
+      "empty_Nm": 62.8,
+      "full_liquid_Nm": 67.8,
+      "full_rigid_Nm": 169.9,
+      "litres_left": 43.4
+    },
+    {
+      "angle_deg": 40,
+      "empty_Nm": 70.3,
+      "full_liquid_Nm": 74.7,
+      "full_rigid_Nm": 190.4,
+      "litres_left": 33.2
+    },
+    {
+      "angle_deg": 45,
+      "empty_Nm": 77.4,
+      "full_liquid_Nm": 80.8,
+      "full_rigid_Nm": 209.5,
+      "litres_left": 24.0
+    },
+    {
+      "angle_deg": 50,
+      "empty_Nm": 83.8,
+      "full_liquid_Nm": 86.5,
+      "full_rigid_Nm": 226.9,
+      "litres_left": 17.3
+    },
+    {
+      "angle_deg": 55,
+      "empty_Nm": 89.6,
+      "full_liquid_Nm": 91.5,
+      "full_rigid_Nm": 242.7,
+      "litres_left": 11.6
+    },
+    {
+      "angle_deg": 60,
+      "empty_Nm": 94.8,
+      "full_liquid_Nm": 96.0,
+      "full_rigid_Nm": 256.5,
+      "litres_left": 7.3
+    },
+    {
+      "angle_deg": 65,
+      "empty_Nm": 99.2,
+      "full_liquid_Nm": 99.9,
+      "full_rigid_Nm": 268.5,
+      "litres_left": 4.2
+    },
+    {
+      "angle_deg": 70,
+      "empty_Nm": 102.8,
+      "full_liquid_Nm": 103.2,
+      "full_rigid_Nm": 278.4,
+      "litres_left": 2.2
+    },
+    {
+      "angle_deg": 75,
+      "empty_Nm": 105.7,
+      "full_liquid_Nm": 105.9,
+      "full_rigid_Nm": 286.1,
+      "litres_left": 1.0
+    },
+    {
+      "angle_deg": 80,
+      "empty_Nm": 107.8,
+      "full_liquid_Nm": 107.8,
+      "full_rigid_Nm": 291.7,
+      "litres_left": 0.3
+    },
+    {
+      "angle_deg": 85,
+      "empty_Nm": 109.0,
+      "full_liquid_Nm": 109.0,
+      "full_rigid_Nm": 295.1,
+      "litres_left": 0.1
+    },
+    {
+      "angle_deg": 90,
+      "empty_Nm": 109.4,
+      "full_liquid_Nm": 109.4,
+      "full_rigid_Nm": 296.2,
+      "litres_left": 0.0
+    },
+    {
+      "angle_deg": 95,
+      "empty_Nm": 109.0,
+      "full_liquid_Nm": 109.0,
+      "full_rigid_Nm": 295.1,
+      "litres_left": 0.0
+    },
+    {
+      "angle_deg": 100,
+      "empty_Nm": 107.8,
+      "full_liquid_Nm": 107.8,
+      "full_rigid_Nm": 291.7,
+      "litres_left": 0.0
+    }
+  ]
+}

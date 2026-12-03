@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse">
+<path d="M0,1.8 L10,5 L0,8.2 z" fill="#111"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="1.6" markerHeight="1.6"><circle cx="5" cy="5" r="4" fill="#111"/></marker>
+<pattern id="hs" patternUnits="userSpaceOnUse" width="1.6" height="1.6" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="1.6" stroke="#111" stroke-width="0.13"/></pattern>
+<pattern id="hb" patternUnits="userSpaceOnUse" width="2.4" height="2.4" patternTransform="rotate(-45)">
+<line x1="0" y1="0" x2="0" y2="2.4" stroke="#111" stroke-width="0.13"/><line x1="0.8" y1="0" x2="0.8" y2="2.4" stroke="#111" stroke-width="0.13"/></pattern>
+</defs>
+<style>
+ .vis{fill:none;stroke:#111;stroke-width:0.25;stroke-linejoin:round;stroke-linecap:round}
+ .hid{fill:none;stroke:#111;stroke-width:0.15;stroke-dasharray:1.6 0.8}
+ .thin{stroke:#111;stroke-width:0.13;fill:none} .dim{stroke:#111;stroke-width:0.13;fill:none}
+ .cl{stroke:#111;stroke-width:0.13;stroke-dasharray:6 1.2 1 1.2;fill:none}
+ .ph{stroke:#111;stroke-width:0.13;stroke-dasharray:6 1 1 1 1 1;fill:none}
+ .sec{fill:url(#hs);stroke:#111;stroke-width:0.25} .secb{fill:url(#hb);stroke:#111;stroke-width:0.25}
+ .blk{fill:#111;stroke:#111;stroke-width:0.1}
+ .frame{fill:none;stroke:#111;stroke-width:0.5} .tb{fill:none;stroke:#111;stroke-width:0.3}
+ text{font-family:"DejaVu Sans","Noto Sans CJK JP","Noto Sans JP",Arial,sans-serif;fill:#111}
+ .dt{font-size:2.6px} .vt{font-size:3.2px;font-weight:bold} .bt{font-size:2.6px;font-weight:bold}
+ .bal{fill:#fff;stroke:#111;stroke-width:0.18} .dot{fill:#111}
+ .tt{font-size:2.3px} .th{font-size:2.3px;font-weight:bold} .big{font-size:4.2px;font-weight:bold} .note{font-size:2.3px}
+ .sm{font-size:2.0px} .ref{font-size:2.2px;fill:#555}
+</style>
+<rect x="0" y="0" width="420.0" height="297.0" fill="#fff"/>
+<rect class="frame" x="10" y="10" width="400.0" height="277.0"/>
+<text class="ref" x="13" y="14.5">REFERENCE DRAWING · generated from the kettle_cad.py model · redraw in SOLIDWORKS before use</text>
+<path class="vis" d="M72.00,187.00 L184.00,187.00 M72.00,183.00 L184.00,183.00 M72.00,183.00 L72.00,187.00 M184.00,183.00 L184.00,187.00 M184.00,183.00 L185.00,183.00 M71.00,183.00 L72.00,183.00 M73.70,173.00 L74.30,173.00 M77.00,183.00 L77.00,117.29 M71.00,183.00 L71.00,117.29 M74.30,183.00 L74.30,173.00 M73.70,183.00 L73.70,173.00 M181.70,173.00 L182.30,173.00 M185.00,183.00 L185.00,118.40 M179.00,183.00 L179.00,118.40 M182.30,183.00 L182.30,173.00 M181.70,183.00 L181.70,173.00 M185.00,118.40 L185.00,117.40 M178.50,118.40 L185.00,118.40 M62.50,117.29 L78.40,117.29 M178.50,117.40 L185.00,117.40 M178.50,118.40 L178.50,117.40 M78.40,116.29 L62.50,116.29 M78.40,117.29 L78.40,116.29 M62.50,117.29 L62.50,116.29"/>
+<path class="vis" d="M72.00,104.00 L184.00,104.00 M184.00,24.00 L184.00,53.00 M184.00,75.00 L184.00,104.00 M72.00,24.00 L184.00,24.00 M72.00,104.00 L72.00,78.50 M72.00,49.50 L72.00,24.00 M130.00,100.00 L180.00,100.00 M130.00,28.00 L130.00,100.00 M130.00,28.00 L180.00,28.00 M180.00,28.00 L180.00,53.00 M180.00,75.00 L180.00,100.00 M76.00,100.00 L126.00,100.00 M76.00,28.00 L76.00,49.50 M76.00,78.50 L76.00,100.00 M76.00,28.00 L126.00,28.00 M126.00,28.00 L126.00,100.00 M181.70,51.00 L182.30,51.00 M181.70,77.00 L182.30,77.00 M181.70,51.00 L181.70,53.00 M182.30,51.00 L182.30,53.00 M182.30,77.00 L182.30,75.00 M181.70,77.00 L181.70,75.00 M185.00,75.00 L185.00,53.00 M77.00,74.00 L77.00,54.00 M178.50,75.00 L185.00,75.00 M178.50,53.00 L185.00,53.00 M178.50,75.00 L178.50,53.00 M62.50,78.50 L62.50,49.50 M78.40,78.50 L62.50,78.50 M78.40,78.50 L78.40,74.00 M77.00,74.00 L78.40,74.00 M77.00,54.00 L78.40,54.00 M78.40,54.00 L78.40,49.50 M78.40,49.50 L62.50,49.50"/>
+<path class="vis" d="M276.00,187.00 L196.00,187.00 M196.00,183.00 L196.00,187.00 M276.00,187.00 L276.00,183.00 M276.00,183.00 L239.00,183.00 M233.00,183.00 L196.00,183.00 M196.30,183.30 L196.30,186.70 M199.70,183.30 L196.30,183.30 M199.70,186.70 L199.70,183.30 M196.30,186.70 L199.70,186.70 M272.30,186.70 L275.70,186.70 M272.30,183.30 L272.30,186.70 M275.70,183.30 L272.30,183.30 M275.70,186.70 L275.70,183.30 M233.00,183.00 L239.00,183.00 M239.00,183.00 L239.00,118.40 M249.00,183.00 L239.00,173.00 M239.00,117.40 L239.00,117.29 M233.00,117.40 L233.00,117.29 M233.00,183.00 L233.00,118.40 M223.00,183.00 L233.00,173.00 M225.00,118.40 L225.00,117.40 M225.00,118.40 L233.00,118.40 M239.00,118.40 L247.00,118.40 M247.00,118.40 L247.00,117.40 M225.00,117.40 L247.00,117.40 M226.00,116.29 L246.00,116.29 M226.00,117.29 L233.00,117.29 M239.00,117.29 L246.00,117.29 M246.00,117.29 L250.50,117.29 M221.50,117.29 L226.00,117.29 M221.50,116.29 L226.00,116.29 M246.00,116.29 L250.50,116.29 M226.00,117.29 L226.00,116.29 M246.00,117.29 L246.00,116.29 M250.50,117.29 L250.50,116.29 M221.50,117.29 L221.50,116.29"/>
+<line class="cl" x1="74.00" y1="115.00" x2="74.00" y2="189.00"/>
+<line class="cl" x1="74.00" y1="16.00" x2="74.00" y2="112.00"/>
+<line class="cl" x1="182.00" y1="115.00" x2="182.00" y2="189.00"/>
+<line class="cl" x1="182.00" y1="16.00" x2="182.00" y2="112.00"/>
+<line class="cl" x1="64.00" y1="64.00" x2="192.00" y2="64.00"/>
+<line class="cl" x1="236.00" y1="115.00" x2="236.00" y2="189.00"/>
+<text class="vt" x="128.00" y="208.00" text-anchor="middle">FRONT VIEW  正面図</text>
+<text class="vt" x="236.00" y="66.00" text-anchor="middle">TOP VIEW  平面図</text>
+<text class="vt" x="236.00" y="208.00" text-anchor="middle">RIGHT SIDE VIEW  右側面図</text>
+<line class="thin" x1="72.00" y1="188.20" x2="72.00" y2="197.00"/>
+<line class="thin" x1="184.00" y1="188.20" x2="184.00" y2="197.00"/>
+<line class="dim" x1="72.00" y1="195.00" x2="184.00" y2="195.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="128.00" y="193.90" text-anchor="middle">1120</text>
+<line class="thin" x1="74.00" y1="188.20" x2="74.00" y2="203.00"/>
+<line class="thin" x1="182.00" y1="188.20" x2="182.00" y2="203.00"/>
+<line class="dim" x1="74.00" y1="201.00" x2="182.00" y2="201.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="128.00" y="199.90" text-anchor="middle">1080 (pillar centres)</text>
+<line class="thin" x1="186.20" y1="187.00" x2="195.00" y2="187.00"/>
+<line class="thin" x1="186.20" y1="117.40" x2="195.00" y2="117.40"/>
+<line class="dim" x1="193.00" y1="187.00" x2="193.00" y2="117.40" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="191.90" y="152.20" text-anchor="middle" transform="rotate(-90 191.90 152.20)">696</text>
+<line class="thin" x1="61.30" y1="187.00" x2="54.50" y2="187.00"/>
+<line class="thin" x1="61.30" y1="116.29" x2="54.50" y2="116.29"/>
+<line class="dim" x1="56.50" y1="187.00" x2="56.50" y2="116.29" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="55.40" y="151.64" text-anchor="middle" transform="rotate(-90 55.40 151.64)">707.1</text>
+<line class="thin" x1="185.20" y1="104.00" x2="194.00" y2="104.00"/>
+<line class="thin" x1="185.20" y1="24.00" x2="194.00" y2="24.00"/>
+<line class="dim" x1="192.00" y1="104.00" x2="192.00" y2="24.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="190.90" y="64.00" text-anchor="middle" transform="rotate(-90 190.90 64.00)">800</text>
+<line class="thin" x1="178.50" y1="51.80" x2="178.50" y2="45.00"/>
+<line class="thin" x1="185.00" y1="51.80" x2="185.00" y2="45.00"/>
+<line class="dim" x1="178.50" y1="47.00" x2="185.00" y2="47.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="181.75" y="45.90" text-anchor="middle">65</text>
+<line class="thin" x1="62.50" y1="48.30" x2="62.50" y2="41.50"/>
+<line class="thin" x1="78.40" y1="48.30" x2="78.40" y2="41.50"/>
+<line class="dim" x1="62.50" y1="43.50" x2="78.40" y2="43.50" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="70.45" y="42.40" text-anchor="middle">159</text>
+<line class="thin" x1="221.50" y1="115.09" x2="221.50" y2="108.29"/>
+<line class="thin" x1="250.50" y1="115.09" x2="250.50" y2="108.29"/>
+<line class="dim" x1="221.50" y1="110.29" x2="250.50" y2="110.29" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="236.00" y="109.19" text-anchor="middle">290 (idle plate)</text>
+<line class="thin" x1="196.00" y1="188.20" x2="196.00" y2="197.00"/>
+<line class="thin" x1="276.00" y1="188.20" x2="276.00" y2="197.00"/>
+<line class="dim" x1="196.00" y1="195.00" x2="276.00" y2="195.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="236.00" y="193.90" text-anchor="middle">800</text>
+<line class="dim" x1="90.00" y1="172.00" x2="77.00" y2="182.60" marker-end="url(#a)"/>
+<line class="thin" x1="90.00" y1="172.00" x2="106.00" y2="172.00"/>
+<circle class="thin" cx="90.00" cy="172.00" r="1.30" fill="none"/>
+<path class="thin" d="M96.00,172.00 L96.00,175.20 L99.20,172.00 Z"/>
+<text class="sm" x="95.20" y="174.60" text-anchor="end">a3</text>
+<line class="thin" x1="106.00" y1="172.00" x2="108.00" y2="170.00"/>
+<line class="thin" x1="106.00" y1="172.00" x2="108.00" y2="174.00"/>
+<text class="sm" x="108.60" y="172.80" text-anchor="start">pillar to rail</text>
+<line class="dim" x1="103.00" y1="129.29" x2="77.00" y2="117.69" marker-end="url(#a)"/>
+<line class="thin" x1="103.00" y1="129.29" x2="119.00" y2="129.29"/>
+<circle class="thin" cx="103.00" cy="129.29" r="1.30" fill="none"/>
+<path class="thin" d="M109.00,129.29 L109.00,132.49 L112.20,129.29 Z"/>
+<text class="sm" x="108.20" y="131.89" text-anchor="end">a4</text>
+<line class="thin" x1="119.00" y1="129.29" x2="121.00" y2="127.29"/>
+<line class="thin" x1="119.00" y1="129.29" x2="121.00" y2="131.29"/>
+<text class="sm" x="121.60" y="130.09" text-anchor="start">plate to pillar</text>
+<line class="dim" x1="258.00" y1="163.00" x2="244.00" y2="179.00" marker-end="url(#a)"/>
+<line class="thin" x1="258.00" y1="163.00" x2="274.00" y2="163.00"/>
+<path class="thin" d="M264.00,163.00 L264.00,166.20 L267.20,163.00 Z"/>
+<path class="thin" d="M264.00,163.00 L264.00,159.80 L267.20,163.00 Z"/>
+<text class="sm" x="263.20" y="165.60" text-anchor="end">a3</text>
+<line class="thin" x1="274.00" y1="163.00" x2="276.00" y2="161.00"/>
+<line class="thin" x1="274.00" y1="163.00" x2="276.00" y2="165.00"/>
+<text class="sm" x="276.60" y="163.80" text-anchor="start">gussets</text>
+<line class="dim" x1="206.00" y1="38.00" x2="183.00" y2="25.00" marker-end="url(#a)"/>
+<line class="thin" x1="206.00" y1="38.00" x2="222.00" y2="38.00"/>
+<circle class="thin" cx="206.00" cy="38.00" r="1.30" fill="none"/>
+<path class="thin" d="M212.00,38.00 L212.00,41.20 L215.20,38.00 Z"/>
+<text class="sm" x="211.20" y="40.60" text-anchor="end">a3</text>
+<line class="thin" x1="222.00" y1="38.00" x2="224.00" y2="36.00"/>
+<line class="thin" x1="222.00" y1="38.00" x2="224.00" y2="40.00"/>
+<text class="sm" x="224.60" y="38.80" text-anchor="start">rail joints</text>
+<text class="th" x="22.00" y="220.00" text-anchor="start">CUT LIST  切断リスト (SUS304)</text>
+<rect class="tb" x="22.00" y="222.00" width="148.00" height="37.80"/>
+<text class="th" x="23.00" y="225.00" text-anchor="start">No.</text>
+<text class="th" x="32.00" y="225.00" text-anchor="start">Member</text>
+<line class="thin" x1="31.00" y1="222.00" x2="31.00" y2="259.80"/>
+<text class="th" x="84.00" y="225.00" text-anchor="start">Section</text>
+<line class="thin" x1="83.00" y1="222.00" x2="83.00" y2="259.80"/>
+<text class="th" x="109.00" y="225.00" text-anchor="start">Length / size (mm)</text>
+<line class="thin" x1="108.00" y1="222.00" x2="108.00" y2="259.80"/>
+<text class="th" x="161.00" y="225.00" text-anchor="start">Qty</text>
+<line class="thin" x1="160.00" y1="222.00" x2="160.00" y2="259.80"/>
+<line class="thin" x1="22.00" y1="226.20" x2="170.00" y2="226.20"/>
+<text class="tt" x="23.00" y="229.20" text-anchor="start">1</text>
+<text class="tt" x="32.00" y="229.20" text-anchor="start">Long rail</text>
+<text class="tt" x="84.00" y="229.20" text-anchor="start">□40×40×3</text>
+<text class="tt" x="109.00" y="229.20" text-anchor="start">1120</text>
+<text class="tt" x="161.00" y="229.20" text-anchor="start">2</text>
+<line class="thin" x1="22.00" y1="230.40" x2="170.00" y2="230.40"/>
+<text class="tt" x="23.00" y="233.40" text-anchor="start">2</text>
+<text class="tt" x="32.00" y="233.40" text-anchor="start">Cross rail</text>
+<text class="tt" x="84.00" y="233.40" text-anchor="start">□40×40×3</text>
+<text class="tt" x="109.00" y="233.40" text-anchor="start">720</text>
+<text class="tt" x="161.00" y="233.40" text-anchor="start">3</text>
+<line class="thin" x1="22.00" y1="234.60" x2="170.00" y2="234.60"/>
+<text class="tt" x="23.00" y="237.60" text-anchor="start">3</text>
+<text class="tt" x="32.00" y="237.60" text-anchor="start">Pillar, drive</text>
+<text class="tt" x="84.00" y="237.60" text-anchor="start">□60×60×3</text>
+<text class="tt" x="109.00" y="237.60" text-anchor="start">646</text>
+<text class="tt" x="161.00" y="237.60" text-anchor="start">1</text>
+<line class="thin" x1="22.00" y1="238.80" x2="170.00" y2="238.80"/>
+<text class="tt" x="23.00" y="241.80" text-anchor="start">4</text>
+<text class="tt" x="32.00" y="241.80" text-anchor="start">Pillar, idle</text>
+<text class="tt" x="84.00" y="241.80" text-anchor="start">□60×60×3</text>
+<text class="tt" x="109.00" y="241.80" text-anchor="start">657</text>
+<text class="tt" x="161.00" y="241.80" text-anchor="start">1</text>
+<line class="thin" x1="22.00" y1="243.00" x2="170.00" y2="243.00"/>
+<text class="tt" x="23.00" y="246.00" text-anchor="start">5</text>
+<text class="tt" x="32.00" y="246.00" text-anchor="start">Top plate, drive</text>
+<text class="tt" x="84.00" y="246.00" text-anchor="start">PL10</text>
+<text class="tt" x="109.00" y="246.00" text-anchor="start">65 × 220</text>
+<text class="tt" x="161.00" y="246.00" text-anchor="start">1</text>
+<line class="thin" x1="22.00" y1="247.20" x2="170.00" y2="247.20"/>
+<text class="tt" x="23.00" y="250.20" text-anchor="start">6</text>
+<text class="tt" x="32.00" y="250.20" text-anchor="start">Top plate, idle</text>
+<text class="tt" x="84.00" y="250.20" text-anchor="start">PL10</text>
+<text class="tt" x="109.00" y="250.20" text-anchor="start">159 × 290, 14 × 200 notch</text>
+<text class="tt" x="161.00" y="250.20" text-anchor="start">1</text>
+<line class="thin" x1="22.00" y1="251.40" x2="170.00" y2="251.40"/>
+<text class="tt" x="23.00" y="254.40" text-anchor="start">7</text>
+<text class="tt" x="32.00" y="254.40" text-anchor="start">Gusset</text>
+<text class="tt" x="84.00" y="254.40" text-anchor="start">PL6</text>
+<text class="tt" x="109.00" y="254.40" text-anchor="start">100 × 100 right triangle</text>
+<text class="tt" x="161.00" y="254.40" text-anchor="start">4</text>
+<line class="thin" x1="22.00" y1="255.60" x2="170.00" y2="255.60"/>
+<text class="tt" x="23.00" y="258.60" text-anchor="start">8</text>
+<text class="tt" x="32.00" y="258.60" text-anchor="start">End cap (add: not in model)</text>
+<text class="tt" x="84.00" y="258.60" text-anchor="start">PL3</text>
+<text class="tt" x="109.00" y="258.60" text-anchor="start">40 × 40</text>
+<text class="tt" x="161.00" y="258.60" text-anchor="start">4</text>
+<text class="th" x="292.00" y="22.00" text-anchor="start">NOTES  注記</text>
+<text class="note" x="292.00" y="25.60" text-anchor="start">1. SUS304 weldment: base rails □40×40×3, pillars □60×60×3,</text>
+<text class="note" x="295.60" y="29.20" text-anchor="start">plates PL10, gussets PL6. Dimensions in mm.</text>
+<text class="note" x="292.00" y="32.80" text-anchor="start">2. TIG weld; fillet sizes are throat a (JIS Z 3021).</text>
+<text class="note" x="295.60" y="36.40" text-anchor="start">Cross rails butt between long rails, weld all round.</text>
+<text class="note" x="292.00" y="40.00" text-anchor="start">3. Machine both top plates flat and parallel to the base</text>
+<text class="note" x="295.60" y="43.60" text-anchor="start">within 0.2 after welding: they carry the pillow blocks.</text>
+<text class="note" x="292.00" y="47.20" text-anchor="start">4. Cap every open tube end (item 8) and seal-weld: no</text>
+<text class="note" x="295.60" y="50.80" text-anchor="start">hollow sections open to the kitchen (hygiene).</text>
+<text class="note" x="292.00" y="54.40" text-anchor="start">5. Weld nut plates for the M16 levelling feet under the</text>
+<text class="note" x="295.60" y="58.00" text-anchor="start">pillars (item 17, see KT100-GA-001).</text>
+<text class="note" x="292.00" y="61.60" text-anchor="start">6. Pickle and passivate after welding.</text>
+<text class="note" x="292.00" y="65.20" text-anchor="start">7. Drive plate carries the gearbox (KT100-005): keep the</text>
+<text class="note" x="295.60" y="68.80" text-anchor="start">outer face square to the trunnion axis.</text>
+<text class="note" x="292.00" y="72.40" text-anchor="start">8. Unspecified tolerances JIS B 0417-B (welded).</text>
+<text class="th" x="292.00" y="82.00" text-anchor="start">CHECK VALUES</text>
+<rect class="tb" x="292.00" y="84.00" width="118.00" height="21.00"/>
+<text class="th" x="293.00" y="87.00" text-anchor="start">Check</text>
+<text class="th" x="341.00" y="87.00" text-anchor="start">Value</text>
+<line class="thin" x1="340.00" y1="84.00" x2="340.00" y2="105.00"/>
+<text class="th" x="377.00" y="87.00" text-anchor="start">Source</text>
+<line class="thin" x1="376.00" y1="84.00" x2="376.00" y2="105.00"/>
+<line class="thin" x1="292.00" y1="88.20" x2="410.00" y2="88.20"/>
+<text class="tt" x="293.00" y="91.20" text-anchor="start">Pillar top deflection</text>
+<text class="tt" x="341.00" y="91.20" text-anchor="start">about 1.7 mm</text>
+<text class="tt" x="377.00" y="91.20" text-anchor="start">hand calc</text>
+<line class="thin" x1="292.00" y1="92.40" x2="410.00" y2="92.40"/>
+<text class="tt" x="293.00" y="95.40" text-anchor="start">Pillar stress</text>
+<text class="tt" x="341.00" y="95.40" text-anchor="start">31.7 MPa</text>
+<text class="tt" x="377.00" y="95.40" text-anchor="start">hand calc</text>
+<line class="thin" x1="292.00" y1="96.60" x2="410.00" y2="96.60"/>
+<text class="tt" x="293.00" y="99.60" text-anchor="start">Pillar safety factor</text>
+<text class="tt" x="341.00" y="99.60" text-anchor="start">6.5</text>
+<text class="tt" x="377.00" y="99.60" text-anchor="start">hand calc</text>
+<line class="thin" x1="292.00" y1="100.80" x2="410.00" y2="100.80"/>
+<text class="tt" x="293.00" y="103.80" text-anchor="start">Weldment mass</text>
+<text class="tt" x="341.00" y="103.80" text-anchor="start">28.1 kg</text>
+<text class="tt" x="377.00" y="103.80" text-anchor="start">CAD model</text>
+<rect class="tb" x="292.0" y="239.0" width="118.0" height="48.0" fill="#fff"/>
+<line class="thin" x1="292.00" y1="251.00" x2="410.00" y2="251.00"/>
+<line class="thin" x1="292.00" y1="263.00" x2="410.00" y2="263.00"/>
+<line class="thin" x1="292.00" y1="275.00" x2="410.00" y2="275.00"/>
+<line class="thin" x1="351.00" y1="251.00" x2="351.00" y2="287.00"/>
+<text class="big" x="294.00" y="244.50" text-anchor="start">FRAME WELDMENT  フレーム溶接構造</text>
+<text class="tt" x="294.00" y="249.00" text-anchor="start">Items 14, 15, 16 · base frame and pillars</text>
+<text class="tt" x="294.00" y="255.00" text-anchor="start">DWG No.</text>
+<text class="th" x="294.00" y="259.50" text-anchor="start">KT100-006  Rev A</text>
+<text class="tt" x="353.00" y="255.00" text-anchor="start">SCALE / SHEET</text>
+<text class="th" x="353.00" y="259.50" text-anchor="start">1:10   A3   6/7</text>
+<text class="tt" x="294.00" y="267.00" text-anchor="start">PROJECTION</text>
+<text class="th" x="294.00" y="271.50" text-anchor="start">Third angle (JIS B 0001)</text>
+<text class="tt" x="353.00" y="267.00" text-anchor="start">MATERIAL / MASS</text>
+<text class="th" x="353.00" y="271.50" text-anchor="start">SUS304  28.1 kg</text>
+<text class="tt" x="294.00" y="279.00" text-anchor="start">DRAWN / CHECKED</text>
+<text class="th" x="294.00" y="283.50" text-anchor="start">____________ / ____________</text>
+<text class="tt" x="353.00" y="279.00" text-anchor="start">DATE / SOURCE</text>
+<text class="th" x="353.00" y="283.50" text-anchor="start">2026-12-03  kettle_cad.py</text>
+<circle class="thin" cx="347.00" cy="269.00" r="2.60" fill="none"/>
+<circle class="thin" cx="347.00" cy="269.00" r="1.20" fill="none"/>
+<path class="thin" d="M336.0,266.4 L341.0,267.8 L341.0,270.2 L336.0,271.6 Z"/>
+</svg>

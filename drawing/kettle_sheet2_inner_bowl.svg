@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420.0mm" height="297.0mm" viewBox="0 0 420.0 297.0">
+<defs><marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto-start-reverse">
+<path d="M0,1.8 L10,5 L0,8.2 z" fill="#111"/></marker>
+<marker id="d" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="1.6" markerHeight="1.6"><circle cx="5" cy="5" r="4" fill="#111"/></marker>
+<pattern id="hs" patternUnits="userSpaceOnUse" width="1.6" height="1.6" patternTransform="rotate(45)">
+<line x1="0" y1="0" x2="0" y2="1.6" stroke="#111" stroke-width="0.13"/></pattern>
+<pattern id="hb" patternUnits="userSpaceOnUse" width="2.4" height="2.4" patternTransform="rotate(-45)">
+<line x1="0" y1="0" x2="0" y2="2.4" stroke="#111" stroke-width="0.13"/><line x1="0.8" y1="0" x2="0.8" y2="2.4" stroke="#111" stroke-width="0.13"/></pattern>
+</defs>
+<style>
+ .vis{fill:none;stroke:#111;stroke-width:0.25;stroke-linejoin:round;stroke-linecap:round}
+ .hid{fill:none;stroke:#111;stroke-width:0.15;stroke-dasharray:1.6 0.8}
+ .thin{stroke:#111;stroke-width:0.13;fill:none} .dim{stroke:#111;stroke-width:0.13;fill:none}
+ .cl{stroke:#111;stroke-width:0.13;stroke-dasharray:6 1.2 1 1.2;fill:none}
+ .ph{stroke:#111;stroke-width:0.13;stroke-dasharray:6 1 1 1 1 1;fill:none}
+ .sec{fill:url(#hs);stroke:#111;stroke-width:0.25} .secb{fill:url(#hb);stroke:#111;stroke-width:0.25}
+ .blk{fill:#111;stroke:#111;stroke-width:0.1}
+ .frame{fill:none;stroke:#111;stroke-width:0.5} .tb{fill:none;stroke:#111;stroke-width:0.3}
+ text{font-family:"DejaVu Sans","Noto Sans CJK JP","Noto Sans JP",Arial,sans-serif;fill:#111}
+ .dt{font-size:2.6px} .vt{font-size:3.2px;font-weight:bold} .bt{font-size:2.6px;font-weight:bold}
+ .bal{fill:#fff;stroke:#111;stroke-width:0.18} .dot{fill:#111}
+ .tt{font-size:2.3px} .th{font-size:2.3px;font-weight:bold} .big{font-size:4.2px;font-weight:bold} .note{font-size:2.3px}
+ .sm{font-size:2.0px} .ref{font-size:2.2px;fill:#555}
+</style>
+<rect x="0" y="0" width="420.0" height="297.0" fill="#fff"/>
+<rect class="frame" x="10" y="10" width="400.0" height="277.0"/>
+<text class="ref" x="13" y="14.5">REFERENCE DRAWING · generated from the kettle_cad.py model · redraw in SOLIDWORKS before use</text>
+<path class="blk" d="M59.00,48.00 L59.00,59.40 A76.00,76.00 0 0 0 135.00,135.40 L135.00,136.00 A76.60,76.60 0 0 1 58.40,59.40 L58.40,48.00 Z"/>
+<line class="vis" x1="59.00" y1="48.00" x2="135.00" y2="48.00"/>
+<path class="vis" d="M135.00,48.00 L211.60,48.00 L211.60,59.40 A76.60,76.60 0 0 1 135.00,136.00"/>
+<line class="cl" x1="135.00" y1="34.00" x2="135.00" y2="142.00"/>
+<line class="cl" x1="132.00" y1="59.40" x2="138.00" y2="59.40"/>
+<line class="cl" x1="135.00" y1="56.40" x2="135.00" y2="62.40"/>
+<text class="sm" x="137.00" y="57.90" text-anchor="start">sphere centre</text>
+<text class="sm" x="60.40" y="146.00" text-anchor="start">SECTION (left half)</text>
+<text class="sm" x="209.60" y="146.00" text-anchor="end">OUTSIDE (right half)</text>
+<line class="ph" x1="59.34" y1="66.60" x2="135.00" y2="66.60"/>
+<line class="dim" x1="85.00" y1="79.40" x2="75.00" y2="66.60" marker-end="url(#a)"/>
+<line class="thin" x1="85.00" y1="79.40" x2="116.92" y2="79.40"/>
+<text class="dt" x="85.40" y="78.60" text-anchor="start">100 L working level, 344 from bottom</text>
+<line class="thin" x1="58.40" y1="46.80" x2="58.40" y2="37.00"/>
+<line class="thin" x1="211.60" y1="46.80" x2="211.60" y2="37.00"/>
+<line class="dim" x1="58.40" y1="39.00" x2="211.60" y2="39.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="135.00" y="37.90" text-anchor="middle">Ø766 (outside)</text>
+<line class="dim" x1="59.00" y1="53.50" x2="145.00" y2="53.50" marker-start="url(#a)"/>
+<text class="dt" x="83.00" y="52.40" text-anchor="middle">Ø760 (inside)</text>
+<line class="thin" x1="212.80" y1="48.00" x2="220.60" y2="48.00"/>
+<line class="thin" x1="212.80" y1="59.40" x2="220.60" y2="59.40"/>
+<line class="dim" x1="218.60" y1="48.00" x2="218.60" y2="59.40" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="217.50" y="53.70" text-anchor="middle" transform="rotate(-90 217.50 53.70)">57</text>
+<line class="thin" x1="212.80" y1="48.00" x2="228.60" y2="48.00"/>
+<line class="thin" x1="136.20" y1="136.00" x2="228.60" y2="136.00"/>
+<line class="dim" x1="226.60" y1="48.00" x2="226.60" y2="136.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="225.50" y="92.00" text-anchor="middle" transform="rotate(-90 225.50 92.00)">440</text>
+<line class="dim" x1="135.00" y1="59.40" x2="81.26" y2="113.14" marker-end="url(#a)"/>
+<text class="dt" x="106.94" y="87.46" text-anchor="start" transform="rotate(45 106.94 87.46)">SR380 (inside)</text>
+<line class="dim" x1="54.40" y1="93.40" x2="63.02" y2="85.60" marker-end="url(#a)"/>
+<line class="thin" x1="54.40" y1="93.40" x2="33.40" y2="93.40"/>
+<text class="dt" x="54.00" y="92.60" text-anchor="end">t3 ±0.3 (spun)</text>
+<line class="dim" x1="123.00" y1="115.40" x2="111.51" y2="131.38" marker-end="url(#a)"/>
+<line class="thin" x1="123.00" y1="115.40" x2="139.00" y2="115.40"/>
+<g transform="translate(126.00 115.40) rotate(0)"><path class="thin" style="stroke-width:0.18" d="M-2.0,-3.46 L0,0 L4.6,-7.97 L11,-7.97"/><line class="thin" style="stroke-width:0.18" x1="-2.0" y1="-3.46" x2="2.0" y2="-3.46"/><text class="sm" x="5.2" y="-8.6">Ra 0.8</text><text class="sm" x="5.2" y="-5.4">food side</text></g>
+<circle class="thin" cx="59.00" cy="48.00" r="6.50" fill="none"/>
+<text class="vt" x="51.50" y="43.00" text-anchor="end">A</text>
+<text class="vt" x="135.00" y="153.00" text-anchor="middle">FRONT VIEW, HALF SECTION  正面図（半断面）  1:5</text>
+<rect class="sec" x="62.00" y="193.00" width="6.00" height="34.00"/>
+<path class="thin" d="M60.00,227.00 q2,-2 4,0 t4,0"/>
+<path class="ph" d="M32.00,193.00 L68.00,193.00 L68.00,187.00 L32.00,187.00"/>
+<text class="sm" x="33.00" y="185.50" text-anchor="start">rim flange, item 3 (phantom)</text>
+<line class="thin" x1="62.00" y1="191.80" x2="62.00" y2="180.00"/>
+<line class="thin" x1="68.00" y1="191.80" x2="68.00" y2="180.00"/>
+<line class="dim" x1="62.00" y1="182.00" x2="68.00" y2="182.00" marker-start="url(#a)" marker-end="url(#a)"/>
+<text class="dt" x="65.00" y="180.90" text-anchor="middle">3</text>
+<line class="dim" x1="82.00" y1="186.00" x2="68.00" y2="193.20" marker-end="url(#a)"/>
+<line class="thin" x1="82.00" y1="186.00" x2="102.00" y2="186.00"/>
+<circle class="thin" cx="82.00" cy="186.00" r="1.30" fill="none"/>
+<line class="thin" x1="88.00" y1="186.00" x2="88.00" y2="189.20"/>
+<line class="thin" x1="89.60" y1="186.00" x2="89.60" y2="189.20"/>
+<line class="thin" x1="87.20" y1="190.40" x2="90.40" y2="190.40"/>
+<text class="sm" x="88.80" y="193.20" text-anchor="middle">G</text>
+<text class="sm" x="87.20" y="188.60" text-anchor="end"></text>
+<line class="thin" x1="102.00" y1="186.00" x2="104.00" y2="184.00"/>
+<line class="thin" x1="102.00" y1="186.00" x2="104.00" y2="188.00"/>
+<text class="sm" x="104.60" y="186.80" text-anchor="start">food side</text>
+<line class="dim" x1="80.00" y1="221.00" x2="68.20" y2="217.00" marker-end="url(#a)"/>
+<line class="thin" x1="80.00" y1="221.00" x2="98.00" y2="221.00"/>
+<g transform="translate(83.00 221.00) rotate(0)"><path class="thin" style="stroke-width:0.18" d="M-2.0,-3.46 L0,0 L4.6,-7.97 L11,-7.97"/><line class="thin" style="stroke-width:0.18" x1="-2.0" y1="-3.46" x2="2.0" y2="-3.46"/><text class="sm" x="5.2" y="-8.6">Ra 0.8</text><text class="sm" x="5.2" y="-5.4">inside</text></g>
+<text class="vt" x="34.00" y="233.00" text-anchor="start">DETAIL A  詳細A  2:1</text>
+<text class="sm" x="34.00" y="237.50" text-anchor="start">Weld the bowl edge to the flange bore flush on the food side,</text>
+<text class="sm" x="34.00" y="240.50" text-anchor="start">grind (G) and repolish to Ra 0.8. No crevice at the joint.</text>
+<text class="th" x="292.00" y="22.00" text-anchor="start">NOTES  注記</text>
+<text class="note" x="292.00" y="25.60" text-anchor="start">1. Material SUS304 2B, t3, spin-formed. Dimensions in mm.</text>
+<text class="note" x="292.00" y="29.20" text-anchor="start">2. Food side (inside) Ra ≤ 0.8 µm, polished: no pits, laps</text>
+<text class="note" x="295.60" y="32.80" text-anchor="start">or tool marks.</text>
+<text class="note" x="292.00" y="36.40" text-anchor="start">3. Wall after spinning 3.0 ±0.3: measure at 5 points on one</text>
+<text class="note" x="295.60" y="40.00" text-anchor="start">meridian and record.</text>
+<text class="note" x="292.00" y="43.60" text-anchor="start">4. Inside profile: sphere SR380 tangent to cylinder Ø760 × 57.</text>
+<text class="note" x="292.00" y="47.20" text-anchor="start">5. Sphere centre is 20 mm below the trunnion axis</text>
+<text class="note" x="295.60" y="50.80" text-anchor="start">(KT100-GA-001): datum for every bowl dimension.</text>
+<text class="note" x="292.00" y="54.40" text-anchor="start">6. Brim 142.2 L; working 100 L at 344 mm depth.</text>
+<text class="note" x="295.60" y="58.00" text-anchor="start">Etch the level mark inside, flush.</text>
+<text class="note" x="292.00" y="61.60" text-anchor="start">7. Thermowell (item 5) is welded to the OUTSIDE, 40° from the</text>
+<text class="note" x="295.60" y="65.20" text-anchor="start">bottom on the back: no hole through the bowl.</text>
+<text class="note" x="292.00" y="68.80" text-anchor="start">8. Unspecified tolerances JIS B 0405-c (spun part).</text>
+<text class="note" x="292.00" y="72.40" text-anchor="start">9. Outside as spun; pickle and passivate after welding.</text>
+<text class="th" x="292.00" y="82.00" text-anchor="start">CHECK VALUES</text>
+<rect class="tb" x="292.00" y="84.00" width="118.00" height="25.20"/>
+<text class="th" x="293.00" y="87.00" text-anchor="start">Check</text>
+<text class="th" x="341.00" y="87.00" text-anchor="start">Value</text>
+<line class="thin" x1="340.00" y1="84.00" x2="340.00" y2="109.20"/>
+<text class="th" x="377.00" y="87.00" text-anchor="start">Source</text>
+<line class="thin" x1="376.00" y1="84.00" x2="376.00" y2="109.20"/>
+<line class="thin" x1="292.00" y1="88.20" x2="410.00" y2="88.20"/>
+<text class="tt" x="293.00" y="91.20" text-anchor="start">Volume to brim</text>
+<text class="tt" x="341.00" y="91.20" text-anchor="start">142.2 L</text>
+<text class="tt" x="377.00" y="91.20" text-anchor="start">hand calc</text>
+<line class="thin" x1="292.00" y1="92.40" x2="410.00" y2="92.40"/>
+<text class="tt" x="293.00" y="95.40" text-anchor="start">Working volume / depth</text>
+<text class="tt" x="341.00" y="95.40" text-anchor="start">100 L / 344 mm</text>
+<text class="tt" x="377.00" y="95.40" text-anchor="start">hand calc</text>
+<line class="thin" x1="292.00" y1="96.60" x2="410.00" y2="96.60"/>
+<text class="tt" x="293.00" y="99.60" text-anchor="start">Mass (part)</text>
+<text class="tt" x="341.00" y="99.60" text-anchor="start">25.0 kg</text>
+<text class="tt" x="377.00" y="99.60" text-anchor="start">CAD model</text>
+<line class="thin" x1="292.00" y1="100.80" x2="410.00" y2="100.80"/>
+<text class="tt" x="293.00" y="103.80" text-anchor="start">Bowl group mass</text>
+<text class="tt" x="341.00" y="103.80" text-anchor="start">62.2 kg</text>
+<text class="tt" x="377.00" y="103.80" text-anchor="start">CAD (calc 61.3)</text>
+<line class="thin" x1="292.00" y1="105.00" x2="410.00" y2="105.00"/>
+<text class="tt" x="293.00" y="108.00" text-anchor="start">Group CG below rim</text>
+<text class="tt" x="341.00" y="108.00" text-anchor="start">217 mm</text>
+<text class="tt" x="377.00" y="108.00" text-anchor="start">CAD (calc 222)</text>
+<rect class="tb" x="292.0" y="239.0" width="118.0" height="48.0" fill="#fff"/>
+<line class="thin" x1="292.00" y1="251.00" x2="410.00" y2="251.00"/>
+<line class="thin" x1="292.00" y1="263.00" x2="410.00" y2="263.00"/>
+<line class="thin" x1="292.00" y1="275.00" x2="410.00" y2="275.00"/>
+<line class="thin" x1="351.00" y1="251.00" x2="351.00" y2="287.00"/>
+<text class="big" x="294.00" y="244.50" text-anchor="start">INNER BOWL  内釜</text>
+<text class="tt" x="294.00" y="249.00" text-anchor="start">Item 1 · spun shell, food contact</text>
+<text class="tt" x="294.00" y="255.00" text-anchor="start">DWG No.</text>
+<text class="th" x="294.00" y="259.50" text-anchor="start">KT100-002  Rev A</text>
+<text class="tt" x="353.00" y="255.00" text-anchor="start">SCALE / SHEET</text>
+<text class="th" x="353.00" y="259.50" text-anchor="start">1:5   A3   2/7</text>
+<text class="tt" x="294.00" y="267.00" text-anchor="start">PROJECTION</text>
+<text class="th" x="294.00" y="271.50" text-anchor="start">Third angle (JIS B 0001)</text>
+<text class="tt" x="353.00" y="267.00" text-anchor="start">MATERIAL / MASS</text>
+<text class="th" x="353.00" y="271.50" text-anchor="start">SUS304 t3  25.0 kg</text>
+<text class="tt" x="294.00" y="279.00" text-anchor="start">DRAWN / CHECKED</text>
+<text class="th" x="294.00" y="283.50" text-anchor="start">____________ / ____________</text>
+<text class="tt" x="353.00" y="279.00" text-anchor="start">DATE / SOURCE</text>
+<text class="th" x="353.00" y="283.50" text-anchor="start">2026-12-03  kettle_cad.py</text>
+<circle class="thin" cx="347.00" cy="269.00" r="2.60" fill="none"/>
+<circle class="thin" cx="347.00" cy="269.00" r="1.20" fill="none"/>
+<path class="thin" d="M336.0,266.4 L341.0,267.8 L341.0,270.2 L336.0,271.6 Z"/>
+</svg>

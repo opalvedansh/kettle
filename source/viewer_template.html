@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 L Tilting Rotating Kettle: 3D Model</title>
+<style>
+  :root { --ink:#1d232b; --muted:#5d6672; --line:#d9dde3; --panel:rgba(255,255,255,0.92); --accent:#2457c5; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; height:100%; overflow:hidden; font:14px/1.4 system-ui,-apple-system,"Segoe UI","Hiragino Sans","Noto Sans JP",sans-serif; color:var(--ink); background:#eef0f3; }
+  #c { position:fixed; inset:0; width:100%; height:100%; display:block; touch-action:none; }
+  .panel { position:fixed; background:var(--panel); border:1px solid var(--line); border-radius:12px; box-shadow:0 4px 18px rgba(20,30,50,.08); }
+  #info { top:16px; left:16px; padding:14px 16px; max-width:330px; }
+  #info h1 { font-size:16px; margin:0 0 4px; }
+  #info p { margin:0 0 10px; color:var(--muted); font-size:13px; }
+  .stats { display:grid; grid-template-columns:auto auto; gap:2px 14px; font-size:13px; }
+  .stats dt { color:var(--muted); } .stats dd { margin:0; font-variant-numeric:tabular-nums; text-align:right; }
+  #ctrl { left:50%; transform:translateX(-50%); bottom:16px; padding:12px 16px; display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; justify-content:center; max-width:calc(100% - 32px); }
+  #ctrl label { font-size:13px; color:var(--muted); display:flex; align-items:center; gap:8px; }
+  #tilt { width:220px; accent-color:var(--accent); }
+  #tiltVal { min-width:34px; font-variant-numeric:tabular-nums; color:var(--ink); font-weight:600; }
+  .btns { display:flex; gap:6px; flex-wrap:wrap; }
+  button { font:inherit; font-size:13px; padding:5px 10px; border:1px solid #c8ced6; background:#fff; border-radius:7px; cursor:pointer; color:var(--ink); }
+  button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  #tip { position:fixed; pointer-events:none; padding:6px 9px; background:#1d232b; color:#fff; border-radius:6px; font-size:12px; display:none; max-width:260px; }
+  #tip b { display:block; font-size:12.5px; }
+  #hint { position:fixed; right:16px; top:16px; padding:8px 12px; font-size:12px; color:var(--muted); }
+  .render #info, .render #ctrl, .render #hint, .render #tip { display:none !important; }
+  @media (max-width: 640px) { #info { max-width:calc(100% - 32px); } #info p { display:none; } #hint { display:none; } #tilt { width:150px; } }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="info" class="panel">
+  <h1>100 L tilting rotating kettle</h1>
+  <p>Electric double-wall kettle tilted by a hand wheel through a self-locking 50:1 worm gear. Reference model built from the hand calculations.</p>
+  <dl class="stats" id="stats"></dl>
+</div>
+<div id="hint" class="panel">Drag to orbit · scroll or pinch to zoom · hover a part for its name</div>
+<div id="ctrl" class="panel">
+  <label>Tilt <input id="tilt" type="range" min="0" max="95" step="1" value="0"><span id="tiltVal">0°</span></label>
+  <div class="btns" id="views">
+    <button data-view="iso" class="on">3D</button><button data-view="front">Front</button>
+    <button data-view="side">Side</button><button data-view="top">Top</button>
+  </div>
+  <div class="btns">
+    <button id="cutBtn">Cut away</button><button id="playBtn">Play tilt</button>
+  </div>
+</div>
+<div id="tip"></div>
+<script>/*THREE_MIN_JS*/</script>
+<script>
+const MESH_INDEX = /*MESH_INDEX*/;
+const MESH_B64 = "/*MESH_B64*/";
+const STATS = /*STATS*/;
+
+const params = new URLSearchParams(location.search);
+if (params.get("render")) document.body.classList.add("render");
+
+// ---- decode mesh
+const raw = Uint8Array.from(atob(MESH_B64), c => c.charCodeAt(0)).buffer;
+
+// ---- renderer, scene, camera
+const canvas = document.getElementById("c");
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+renderer.outputEncoding = THREE.sRGBEncoding;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.92;
+renderer.shadowMap.enabled = true;
+renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.localClippingEnabled = true;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xe9ecf0);
+const camera = new THREE.PerspectiveCamera(32, 1, 0.01, 50);
+
+// soft studio environment for metal reflections (built from emissive panels)
+(function makeEnv() {
+  const env = new THREE.Scene();
+  const room = new THREE.Mesh(new THREE.BoxGeometry(10, 6, 10), new THREE.MeshBasicMaterial({ color: 0x5f656d, side: THREE.BackSide }));
+  env.add(room);
+  const panel = (w, h, x, y, z, ry, rx, c) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: c }));
+    m.position.set(x, y, z); m.rotation.y = ry; m.rotation.x = rx; env.add(m);
+  };
+  panel(6, 1.2, 0, 2.9, 0, 0, Math.PI / 2, 0xffffff);
+  panel(3, 2.5, -4.9, 1, 0, Math.PI / 2, 0, 0xf2f4f7);
+  panel(3, 2.5, 4.9, 1, 1, -Math.PI / 2, 0, 0xd0d6de);
+  panel(4, 2, 0, 1, 4.9, Math.PI, 0, 0xe8ebef);
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(env, 0.04).texture;
+})();
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8a8f96, 0.35));
+const sun = new THREE.DirectionalLight(0xffffff, 1.6);
+sun.position.set(-1.2, 4.2, 1.6);
+sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048);
+Object.assign(sun.shadow.camera, { left: -1.4, right: 1.4, top: 1.4, bottom: -1.4, near: 0.5, far: 8 });
+sun.shadow.bias = -0.0004;
+scene.add(sun);
+
+// model root: CAD is z-up in mm -> three is y-up in m
+const root = new THREE.Group();
+root.rotation.x = -Math.PI / 2;
+root.scale.setScalar(0.001);
+root.position.y = 0.81;                          // floor (z = -810 mm) at y = 0
+scene.add(root);
+const tiltGroup = new THREE.Group();
+root.add(tiltGroup);
+
+const ground = new THREE.Mesh(new THREE.CircleGeometry(3, 64), new THREE.ShadowMaterial({ opacity: 0.18 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+const grid = new THREE.GridHelper(3, 30, 0xc9ced6, 0xdde1e6); grid.position.y = 0.0005; scene.add(grid);
+
+const cutPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0);  // removes the front half (world +z = model front)
+const pickables = [];
+const edgeMat = new THREE.LineBasicMaterial({ color: 0x2b3138, transparent: true, opacity: 0.42 });
+for (const e of MESH_INDEX) {
+  const pos = new Float32Array(raw, e.pos_offset, e.pos_count);
+  const idx = new Uint32Array(raw, e.idx_offset, e.idx_count);
+  const g = new THREE.BufferGeometry();
+  g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  g.setIndex(new THREE.BufferAttribute(idx, 1));
+  g.computeVertexNormals();
+  const metal = !/PA|knob|Rubber|heaters/i.test(e.material);
+  const mat = new THREE.MeshStandardMaterial({
+    color: new THREE.Color(...e.color).convertSRGBToLinear(),
+    metalness: metal ? 0.6 : 0.0, roughness: metal ? 0.34 : 0.7, side: THREE.DoubleSide,
+    clippingPlanes: [],
+  });
+  const m = new THREE.Mesh(g, mat);
+  m.castShadow = true; m.receiveShadow = true;
+  m.userData = { name: e.name, material: e.material };
+  const lines = new THREE.LineSegments(new THREE.EdgesGeometry(g, 28), edgeMat.clone());
+  lines.material.clippingPlanes = [];
+  m.add(lines);
+  (e.moving ? tiltGroup : root).add(m);
+  pickables.push(m);
+}
+
+// ---- stats panel
+const statsEl = document.getElementById("stats");
+for (const [k, v] of STATS) { const dt = document.createElement("dt"); dt.textContent = k; const dd = document.createElement("dd"); dd.textContent = v; statsEl.append(dt, dd); }
+
+// ---- tilt
+const tiltEl = document.getElementById("tilt"), tiltVal = document.getElementById("tiltVal");
+function setTilt(deg) { tiltGroup.rotation.x = THREE.MathUtils.degToRad(deg); tiltVal.textContent = Math.round(deg) + "°"; tiltEl.value = deg; }
+tiltEl.addEventListener("input", () => setTilt(+tiltEl.value));
+let playing = false, playT = 0;
+document.getElementById("playBtn").onclick = (ev) => { playing = !playing; ev.target.classList.toggle("on", playing); };
+
+// ---- cut away
+let cut = false;
+document.getElementById("cutBtn").onclick = (ev) => {
+  cut = !cut; ev.target.classList.toggle("on", cut);
+  for (const m of pickables) { m.material.clippingPlanes = cut ? [cutPlane] : []; m.children[0].material.clippingPlanes = cut ? [cutPlane] : []; }
+};
+
+// ---- camera: simple orbit (works with mouse and touch)
+const target = new THREE.Vector3(0.05, 0.55, 0);
+const sph = { r: 3.1, th: -0.75, ph: 1.12 };
+const VIEWS = { iso: { r: 3.1, th: -0.75, ph: 1.12 }, front: { r: 3.3, th: 0, ph: 1.47 }, side: { r: 3.3, th: -Math.PI / 2, ph: 1.47 }, top: { r: 3.2, th: 0, ph: 0.02 } };
+function placeCamera() {
+  camera.position.set(target.x + sph.r * Math.sin(sph.ph) * Math.sin(sph.th), target.y + sph.r * Math.cos(sph.ph), target.z + sph.r * Math.sin(sph.ph) * Math.cos(sph.th));
+  camera.lookAt(target);
+}
+function setView(v) { Object.assign(sph, VIEWS[v]); document.querySelectorAll("#views button").forEach(b => b.classList.toggle("on", b.dataset.view === v)); }
+document.querySelectorAll("#views button").forEach(b => b.onclick = () => setView(b.dataset.view));
+const pointers = new Map(); let pinch0 = 0;
+canvas.addEventListener("pointerdown", e => { canvas.setPointerCapture(e.pointerId); pointers.set(e.pointerId, { x: e.clientX, y: e.clientY }); });
+canvas.addEventListener("pointerup", e => { pointers.delete(e.pointerId); pinch0 = 0; });
+canvas.addEventListener("pointercancel", e => { pointers.delete(e.pointerId); pinch0 = 0; });
+canvas.addEventListener("pointermove", e => {
+  showTip(e);
+  if (!pointers.has(e.pointerId)) return;
+  const p = pointers.get(e.pointerId);
+  if (pointers.size === 1) {
+    sph.th -= (e.clientX - p.x) * 0.006;
+    sph.ph = Math.min(Math.PI - 0.05, Math.max(0.02, sph.ph - (e.clientY - p.y) * 0.006));
+  } else if (pointers.size === 2) {
+    const [a, b] = [...pointers.values()];
+    const d = Math.hypot(a.x - b.x, a.y - b.y);
+    if (pinch0) sph.r = Math.min(9, Math.max(1.2, sph.r * pinch0 / d));
+    pinch0 = d;
+  }
+  p.x = e.clientX; p.y = e.clientY;
+  document.querySelectorAll("#views button").forEach(b => b.classList.remove("on"));
+});
+canvas.addEventListener("wheel", e => { e.preventDefault(); sph.r = Math.min(9, Math.max(1.2, sph.r * Math.exp(e.deltaY * 0.001))); }, { passive: false });
+
+// ---- hover names
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(), tip = document.getElementById("tip");
+let hovered = null;
+function showTip(e) {
+  if (pointers.size) { tip.style.display = "none"; return; }
+  mouse.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const hits = ray.intersectObjects(pickables, false).filter(h => !cut || cutPlane.distanceToPoint(h.point) >= 0);
+  if (hovered) hovered.material.emissive.setHex(0x000000);
+  hovered = hits.length ? hits[0].object : null;
+  if (hovered) {
+    hovered.material.emissive.setHex(0x1b3a7a);
+    tip.innerHTML = "<b></b><span></span>";
+    tip.querySelector("b").textContent = hovered.userData.name.replace(/_/g, " ");
+    tip.querySelector("span").textContent = hovered.userData.material;
+    tip.style.left = (e.clientX + 14) + "px"; tip.style.top = (e.clientY + 14) + "px"; tip.style.display = "block";
+  } else tip.style.display = "none";
+}
+
+// ---- resize + loop
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener("resize", resize); resize();
+if (params.get("view")) setView(params.get("view"));
+if (params.get("tilt")) setTilt(+params.get("tilt"));
+if (params.get("cut")) document.getElementById("cutBtn").click();
+if (params.get("r")) sph.r = +params.get("r");
+if (params.get("th")) sph.th = +params.get("th");
+if (params.get("ph")) sph.ph = +params.get("ph");
+for (const a of ["x", "y", "z"]) if (params.get("t" + a)) target[a] = +params.get("t" + a);
+const hide = (params.get("hide") || "").split(",");
+for (const m of pickables) if (hide.includes(m.userData.name)) m.visible = false;
+let last = performance.now();
+function loop(t) {
+  const dt = Math.min(0.05, (t - last) / 1000); last = t;
+  if (playing) { playT += dt; setTilt(47.5 - 47.5 * Math.cos(playT * 0.6)); }
+  placeCamera();
+  renderer.render(scene, camera);
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+window.__ready = true;
+</script>
+</body>
+</html>
